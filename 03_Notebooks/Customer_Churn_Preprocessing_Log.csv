@@ -1,0 +1,10 @@
+Column,Issue,Action,Reason
+OnlineBackup,62 missing values,"Filled with ""Unknown""",Categorical missing values handled as per selected criteria
+AvgMonthlyDataUsageGB,101 missing values,Filled with Median,Median used as per selected criteria
+SatisfactionScore,202 missing values,Filled with Median,Median used as per selected criteria
+DaysSinceLastContact,99 missing values,Filled with Median,Median used as per selected criteria
+Numeric Columns,Negative values,No changes required,No negative values found
+Churn,Inconsistent target labels,No changes required,Only No and Yes labels found
+SatisfactionScore,Values outside 1 to 5,No changes required,All non-missing values are within valid range
+SeniorCitizen,Values other than 0 and 1,No changes required,Only 0 and 1 values found
+Categorical Columns,Extra spaces,No changes required,No extra spaces found
